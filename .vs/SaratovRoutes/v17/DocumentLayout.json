@@ -11,28 +11,103 @@
       "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\routespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\favoritespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\favoritespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\routepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\routepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\favoritespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\favoritespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\resources\\routes.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\resources\\routes.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\addroutepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\addroutepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\addroutepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
       "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\addroutepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\addroutepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\addroutepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\adminroutespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
       "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\adminroutespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\createstorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\createstorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\createstorypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\createstorypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\storiespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\storiespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\zhilk\\Downloads\\Telegram Desktop\\CreateStoryPage.xaml (3).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\storypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\storypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\models\\route.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\models\\route.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\admintabbedpageflyout.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\admintabbedpageflyout.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\admintabbedpagedetail.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\admintabbedpagedetail.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\models\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\models\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\services\\xamarinsessionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\services\\xamarinsessionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\services\\supabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\services\\supabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\models\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\models\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\models\\favoriteroute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\models\\favoriteroute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\routepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\routepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\routepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\routepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\models\\shiwplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\models\\shiwplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\resources\\routes.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\resources\\routes.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\adminroutespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -55,28 +130,8 @@
       "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\attrationspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\createstorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\createstorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\models\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\models\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\favoritespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\favoritespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\mappage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\mappage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\favoritespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\favoritespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\routepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\routepage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\registerpagedetail.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
@@ -87,39 +142,8 @@
       "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\saratovroutes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\models\\route.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\models\\route.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\models\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\models\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\storypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\storypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\models\\favoriteroute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\models\\favoriteroute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\zhilk\\Downloads\\Telegram Desktop\\CreateStoryPage.xaml (2).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\storiespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\storiespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\services\\supabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\services\\supabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\services\\xamarinsessionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\services\\xamarinsessionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\mainpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
@@ -138,18 +162,6 @@
       "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\app.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|d:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes\\models\\shiwplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{603F56B1-BDF3-410A-BE64-3D60CEB3ABFD}|SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj|solutionrelative:saratovroutes\\saratovroutes\\models\\shiwplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{69B39A7A-8400-41DB-BFEE-81A009028033}|SaratovRoutes\\SaratovRoutes.Android\\SaratovRoutes.Android.csproj|D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\saratovroutes\\saratovroutes.android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{69B39A7A-8400-41DB-BFEE-81A009028033}|SaratovRoutes\\SaratovRoutes.Android\\SaratovRoutes.Android.csproj|solutionrelative:saratovroutes\\saratovroutes.android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -161,15 +173,15 @@
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
-      "VerticalTabListWidth": 199,
+      "VerticalTabListWidth": 137,
       "DocumentGroups": [
         {
           "DockedWidth": 208,
-          "SelectedChildIndex": 39,
+          "SelectedChildIndex": 42,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 39,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\MainPage.xaml.cs",
@@ -186,20 +198,70 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 9,
+              "Title": "CreateStoryPage.xaml",
+              "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\CreateStoryPage.xaml",
+              "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\CreateStoryPage.xaml",
+              "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\CreateStoryPage.xaml",
+              "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\CreateStoryPage.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAIYAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-18T09:22:39.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateStoryPage.xaml (3).cs",
+              "DocumentMoniker": "C:\\Users\\zhilk\\Downloads\\Telegram Desktop\\CreateStoryPage.xaml (3).cs",
+              "ToolTip": "C:\\Users\\zhilk\\Downloads\\Telegram Desktop\\CreateStoryPage.xaml (3).cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAABUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T09:20:17.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdminTabbedPageFlyout.xaml",
+              "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPageFlyout.xaml",
+              "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPageFlyout.xaml",
+              "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPageFlyout.xaml",
+              "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPageFlyout.xaml",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-18T08:33:54.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminTabbedPageDetail.xaml",
+              "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPageDetail.xaml",
+              "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPageDetail.xaml",
+              "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPageDetail.xaml",
+              "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPageDetail.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-18T08:33:46.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "StoryPage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\StoryPage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\StoryPage.xaml.cs",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\StoryPage.xaml.cs",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\StoryPage.xaml.cs",
-              "ViewState": "AQIAAAQBAAAAAAAAAAAowBsBAAAUAAAA",
+              "ViewState": "AQIAACwAAAAAAAAAAAAgwCsAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-17T23:20:04.532Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 29,
               "Title": "AdminTabbedPage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPage.xaml.cs",
@@ -207,12 +269,11 @@
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPage.xaml.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-17T23:02:44.409Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-17T23:02:44.409Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 28,
               "Title": "AdminTabbedPage.xaml",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPage.xaml",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\AdminTabbedPage.xaml",
@@ -225,7 +286,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 27,
               "Title": "AdminRoutesPage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AdminRoutesPage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\AdminRoutesPage.xaml.cs",
@@ -233,8 +294,7 @@
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\AdminRoutesPage.xaml.cs",
               "ViewState": "AQIAABoAAAAAAAAAAAAgwCQAAAAgAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-17T22:56:06.353Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-17T22:56:06.353Z"
             },
             {
               "$type": "Document",
@@ -251,7 +311,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 17,
               "Title": "Profile.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Models\\Profile.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Models\\Profile.cs",
@@ -264,7 +324,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 21,
               "Title": "FavoriteRoute.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Models\\FavoriteRoute.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Models\\FavoriteRoute.cs",
@@ -277,7 +337,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 3,
               "Title": "FavoritesPage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\FavoritesPage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\FavoritesPage.xaml.cs",
@@ -290,70 +350,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 8,
               "Title": "CreateStoryPage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\CreateStoryPage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\CreateStoryPage.xaml.cs",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\CreateStoryPage.xaml.cs",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\CreateStoryPage.xaml.cs",
-              "ViewState": "AQIAACEAAAAAAAAAAAAYwBEAAAAlAAAA",
+              "ViewState": "AQIAAPgAAAAAAAAAAAAqwAkBAAAPAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-17T20:48:52.702Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "CreateStoryPage.xaml (2).cs",
-              "DocumentMoniker": "C:\\Users\\zhilk\\Downloads\\Telegram Desktop\\CreateStoryPage.xaml (2).cs",
-              "ToolTip": "C:\\Users\\zhilk\\Downloads\\Telegram Desktop\\CreateStoryPage.xaml (2).cs",
-              "ViewState": "AQIAAMYBAAAAAAAAAAAmwOkBAAABAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-17T20:48:13.827Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 10,
               "Title": "StoriesPage.xaml",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\StoriesPage.xaml",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\StoriesPage.xaml",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\StoriesPage.xaml",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\StoriesPage.xaml",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAA1AAAA",
+              "ViewState": "AQIAACcAAAAAAAAAAAAowJUAAAAOAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-12-17T20:39:58.214Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 18,
               "Title": "XamarinSessionHandler.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Services\\XamarinSessionHandler.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Services\\XamarinSessionHandler.cs",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Services\\XamarinSessionHandler.cs",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Services\\XamarinSessionHandler.cs",
-              "ViewState": "AQIAACEAAAAAAAAAAAAYwDMAAAANAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADMAAAANAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-17T19:45:09.689Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "DatabaseService.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Models\\DatabaseService.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Models\\DatabaseService.cs",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Models\\DatabaseService.cs",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Models\\DatabaseService.cs",
-              "ViewState": "AQIAAGUAAAAAAAAAAAAswAMAAAAMAAAA",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAMAAAAMAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-17T16:14:11.975Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 36,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\MainPage.xaml",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\MainPage.xaml",
@@ -365,7 +414,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 40,
               "Title": "MainActivity.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes.Android\\MainActivity.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes.Android\\MainActivity.cs",
@@ -377,7 +426,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 41,
               "Title": "Resource.designer.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes.Android\\Resources\\Resource.designer.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes.Android\\Resources\\Resource.designer.cs",
@@ -389,7 +438,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 2,
               "Title": "FavoritesPage.xaml",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\FavoritesPage.xaml",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\FavoritesPage.xaml",
@@ -402,7 +451,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 31,
               "Title": "AttrationsPage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AttrationsPage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\AttrationsPage.xaml.cs",
@@ -410,8 +459,7 @@
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\AttrationsPage.xaml.cs",
               "ViewState": "AQIAAE4AAAAAAAAAAAA7wDwAAAAeAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T16:47:28.504Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T16:47:28.504Z"
             },
             {
               "$type": "Document",
@@ -421,14 +469,14 @@
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\RoutesPage.xaml",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\RoutesPage.xaml",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\RoutesPage.xaml",
-              "ViewState": "AQIAAHgAAAAAAAAAAAAMwIUAAABqAAAA",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAIwB0AAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-12-15T19:56:29.506Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 35,
               "Title": "RegisterPage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\RegisterPage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\RegisterPage.xaml.cs",
@@ -436,12 +484,11 @@
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\RegisterPage.xaml.cs",
               "ViewState": "AQIAADMAAAAAAAAAAAAYwPsAAAANAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T18:42:44.193Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-15T18:42:44.193Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 33,
               "Title": "RegisterPageDetail.xaml",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\RegisterPageDetail.xaml",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\RegisterPageDetail.xaml",
@@ -449,12 +496,11 @@
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\RegisterPageDetail.xaml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-15T18:42:30.151Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-15T18:42:30.151Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 37,
               "Title": "RegisterPage.xaml",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\RegisterPage.xaml",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\RegisterPage.xaml",
@@ -466,19 +512,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 12,
               "Title": "LoginPage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\LoginPage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\LoginPage.xaml.cs",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\LoginPage.xaml.cs",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\LoginPage.xaml.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAAAAAA",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwBcAAAAXAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T18:41:04.391Z"
+              "WhenOpened": "2025-12-15T18:41:04.391Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 38,
               "Title": "LoginPage.xaml",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\LoginPage.xaml",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\LoginPage.xaml",
@@ -490,46 +537,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 19,
               "Title": "SupabaseService.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Services\\SupabaseService.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Services\\SupabaseService.cs",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Services\\SupabaseService.cs",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Services\\SupabaseService.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAUAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-15T17:56:38.864Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 23,
               "Title": "RoutePage.xaml",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\RoutePage.xaml",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\RoutePage.xaml",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\RoutePage.xaml",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\RoutePage.xaml",
-              "ViewState": "AQIAAEsAAAAAAAAAAAAcwHMAAAAOAAAA",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAmwGgAAAAOAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-12-15T17:25:03.36Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 22,
               "Title": "RoutePage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\RoutePage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\RoutePage.xaml.cs",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\RoutePage.xaml.cs",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\RoutePage.xaml.cs",
-              "ViewState": "AQIAAKMAAAAAAAAAAADwv3MAAAANAAAA",
+              "ViewState": "AQIAACgAAAAAAAAAAAAQwDYAAAAXAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-15T17:21:56.361Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 34,
               "Title": "SaratovRoutes.csproj",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj",
@@ -537,63 +584,63 @@
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\SaratovRoutes.csproj",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-12-15T17:13:45.415Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-15T17:13:45.415Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "AddRoutePage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AddRoutePage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\AddRoutePage.xaml.cs",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AddRoutePage.xaml.cs",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\AddRoutePage.xaml.cs",
-              "ViewState": "AQIAALkAAAAAAAAAAAAIwOcAAAAAAAAA",
+              "ViewState": "AQIAAJkAAAAAAAAAAAAowKsAAAAoAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-21T10:22:58.835Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "AddRoutePage.xaml",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AddRoutePage.xaml",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\AddRoutePage.xaml",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AddRoutePage.xaml",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\AddRoutePage.xaml",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC8AAAAOAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAABKAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-09-20T07:00:08.273Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 4,
               "Title": "App.xaml",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\App.xaml",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\App.xaml",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\App.xaml",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\App.xaml",
-              "ViewState": "AQIAAAQAAAAAAAAAAAAmwBEAAAApAAAA",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAmwA8AAABGAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-20T06:42:43.671Z"
+              "WhenOpened": "2025-09-20T06:42:43.671Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 14,
               "Title": "Route.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Models\\Route.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Models\\Route.cs",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Models\\Route.cs",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Models\\Route.cs",
-              "ViewState": "AQIAACIAAAAAAAAAAAAkwCsAAAAcAAAA",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAuwBwAAAAWAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-11T17:04:21.091Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 32,
               "Title": "MapPage.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\MapPage.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\MapPage.xaml.cs",
@@ -601,12 +648,11 @@
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\MapPage.xaml.cs",
               "ViewState": "AQIAAI4AAAAAAAAAAAAkwBsAAAAwAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T16:47:28.4Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T16:47:28.4Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 25,
               "Title": "App.xaml.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\App.xaml.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\App.xaml.cs",
@@ -614,12 +660,11 @@
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\App.xaml.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T16:47:28.449Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T16:47:28.449Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 24,
               "Title": "Shiwplace.cs",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Models\\Shiwplace.cs",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Models\\Shiwplace.cs",
@@ -627,11 +672,12 @@
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Models\\Shiwplace.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T16:47:28.45Z"
+              "WhenOpened": "2025-09-11T16:47:28.45Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 30,
               "Title": "AttrationsPage.xaml",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\AttrationsPage.xaml",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\AttrationsPage.xaml",
@@ -639,12 +685,11 @@
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\AttrationsPage.xaml",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-11T16:47:28.502Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T16:47:28.502Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 26,
               "Title": "Routes.json",
               "DocumentMoniker": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Resources\\Routes.json",
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Resources\\Routes.json",
@@ -652,8 +697,7 @@
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Resources\\Routes.json",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAFAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-11T16:47:28.507Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-11T16:47:28.507Z"
             },
             {
               "$type": "Document",
@@ -663,7 +707,7 @@
               "RelativeDocumentMoniker": "SaratovRoutes\\SaratovRoutes\\Views\\RoutesPage.xaml.cs",
               "ToolTip": "D:\\program\\saratov_routes\\saratov_routes-main\\saratov_routes-main\\SaratovRoutes\\SaratovRoutes\\Views\\RoutesPage.xaml.cs",
               "RelativeToolTip": "SaratovRoutes\\SaratovRoutes\\Views\\RoutesPage.xaml.cs",
-              "ViewState": "AQIAAMYAAAAAAAAAAAAQwNYAAAAAAAAA",
+              "ViewState": "AQIAAGABAAAAAAAAAAAUwG4BAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-11T16:47:28.509Z",
               "EditorCaption": ""

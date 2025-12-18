@@ -44,7 +44,29 @@
                                 HeightRequest="150"
                                 AutoSize="TextChanges"/>
                     </StackLayout>
+                    <!-- Карта для выбора места -->
+                    <StackLayout>
+                        <Label Text="Место истории (необязательно):" 
+           FontSize="14"
+           TextColor="Black"/>
 
+                        <WebView x:Name="MapView" 
+             HeightRequest="350" 
+             VerticalOptions="FillAndExpand" 
+             HorizontalOptions="FillAndExpand" />
+
+                        <Button x:Name="RemovePointButton"
+            Text="🗑️ Удалить точку"
+            BackgroundColor="#FF9800"
+            TextColor="White"
+            CornerRadius="10"
+            HeightRequest="40"
+            Margin="0,5,0,0"
+            IsVisible="False"
+            Clicked="OnRemovePointClicked"
+            Pressed="OnButtonPressed" 
+            Released="OnButtonReleased"/>
+                    </StackLayout>
                     <!-- Изображение истории -->
                     <StackLayout>
                         <Label Text="Изображение для истории (необязательно):" 
@@ -104,29 +126,7 @@
                                 Released="OnButtonReleased"/>
                     </StackLayout>
 
-                    <!-- Карта для выбора места -->
-                    <StackLayout>
-                        <Label Text="Место истории (необязательно):" 
-                               FontSize="14"
-                               TextColor="Black"/>
 
-                        <WebView x:Name="MapView" 
-                                 HeightRequest="350" 
-                                 VerticalOptions="FillAndExpand" 
-                                 HorizontalOptions="FillAndExpand" />
-
-                        <Button x:Name="RemovePointButton"
-                                Text="🗑️ Удалить точку"
-                                BackgroundColor="#FF9800"
-                                TextColor="White"
-                                CornerRadius="10"
-                                HeightRequest="40"
-                                Margin="0,5,0,0"
-                                IsVisible="False"
-                                Clicked="OnRemovePointClicked"
-                                Pressed="OnButtonPressed" 
-                                Released="OnButtonReleased"/>
-                    </StackLayout>
 
                 </StackLayout>
             </ScrollView>

@@ -42,7 +42,7 @@ namespace SaratovRoutes.Views
             }
             catch (Exception ex)
             {
-                await DisplayAlert("Ошибка", $"Произошла ошибка: {ex.Message}", "OK");
+                await DisplayAlert("Ошибка", $"Произошла ошибка. \n Не правильный логин или пароль: {ex.Message}", "OK");
             }
         }
 

@@ -37,7 +37,51 @@ namespace SaratovRoutes.Views
             try
             {
                 var response = await SupabaseService.Instance.From<Route>().Get();
-                allRoutes = response.Models.ToList();
+               // allRoutes = response.Models.ToList();
+
+                 var allRoutesFromDb = response.Models.ToList();
+                var userId = SupabaseService.Instance.Auth.CurrentUser?.Id;
+                var userEmail = SupabaseService.Instance.Auth.CurrentUser?.Email;
+
+                if (userId != null)
+                {
+                    // проверка
+                    Console.WriteLine("============== "+userEmail+" =============");
+
+                    foreach (var item in allRoutesFromDb)
+                    {
+                        Console.WriteLine(item.Title +":"+item.UserId + " и "+ userId);
+                    }
+                    Console.WriteLine("===========================");
+
+
+                    allRoutes = allRoutesFromDb.Where(r => 
+                        r.Type == "default" || 
+                        r.Type == "approved" || 
+                        ((r.Type == "privat" || r.Type == "adminning") && r.UserId == userId)
+                    ).ToList();
+
+                    Console.WriteLine("=========allRoutes1==================");
+
+                    foreach (var item in allRoutes)
+                    {
+                        Console.WriteLine(item.Title + ":" + item.UserId + " и " + userId);
+                    }
+                    Console.WriteLine("===========allRoutes1================");
+                }
+                else
+                {
+                    allRoutes = allRoutesFromDb.Where(r => r.Type == "default" || r.Type == "approved").ToList();
+
+                    Console.WriteLine("=========allRoutes2==================");
+
+                    foreach (var item in allRoutes)
+                    {
+                        Console.WriteLine(item.Title + ":" + item.UserId + " и " + userId);
+                    }
+                    Console.WriteLine("===========allRoutes2================");
+                }
+
 
                 Location userLocation = null;
                 try
@@ -297,6 +341,29 @@ namespace SaratovRoutes.Views
             DurationPicker.SelectedItem = null;
             FilterRoutes();
         }
+
+        private bool _filtersExpanded = true;
+
+        // Обработчик нажатия кнопки
+        private void OnToggleFiltersClicked(object sender, EventArgs e)
+        {
+            _filtersExpanded = !_filtersExpanded;
+
+            // Анимация
+            FiltersContent.IsVisible = _filtersExpanded;
+
+            // Меняем стрелку
+            if (sender is Button button)
+            {
+                button.Text = _filtersExpanded ? "▲" : "▼";
+            }
+
+            // Анимация плавного появления/скрытия
+            // Если нужно плавное скрытие:
+            // await FiltersContent.FadeTo(_filtersExpanded ? 1 : 0, 250);
+            // FiltersContent.IsVisible = _filtersExpanded;
+        }
+
 
     }
 }

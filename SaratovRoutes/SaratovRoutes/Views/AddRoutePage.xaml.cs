@@ -17,9 +17,10 @@ namespace SaratovRoutes.Views
     [XamlCompilation(XamlCompilationOptions.Compile)]
     public partial class AddRoutePage : ContentPage
     {
-        // private readonly string routesFilePath;
+
         private readonly RoutesPage _routesPage;
-        // public event EventHandler RouteAdded;
+        private FileResult photo;
+
         public string[] times = { "До 30 минут", "30-60 минут", "1-3 часа", "3-4 часа", "более 4 часов" };
 
         public AddRoutePage(RoutesPage routesPage)
@@ -29,8 +30,6 @@ namespace SaratovRoutes.Views
             TimePicker.ItemsSource = times;
             _routesPage = routesPage;
 
-            //TimePicker.SelectedItem = times;
-            //  routesFilePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Routes.json");
             MapInit();
 
         }
@@ -121,64 +120,70 @@ namespace SaratovRoutes.Views
             MapView.Source = new HtmlWebViewSource { Html = htmlContent };
         }
 
+        private async void OnSelectImageClicked(object sender, EventArgs e)
+        {
+            try
+            {
+                photo = await FilePicker.PickAsync(new PickOptions
+                {
+                    FileTypes = FilePickerFileType.Images
+                });
+
+                if (photo != null)
+                {
+                    var stream = await photo.OpenReadAsync();
+                    SelectedImage.Source = ImageSource.FromStream(() => stream);
+                }
+            }
+            catch (Exception ex)
+            {
+                await DisplayAlert("Ошибка", $"Не удалось выбрать изображение: {ex.Message}", "OK");
+            }
+        }
+
         private async void OnAddRouteClicked(object sender, EventArgs e)
         {
             var coords = await MapView.EvaluateJavaScriptAsync("document.getElementById('coordsInput').value;");
             var cityName = await MapView.EvaluateJavaScriptAsync("document.getElementById('cityNameInput').value;");
 
-            /* if (!string.IsNullOrEmpty(coords))
-             {
-                 string routeName = RouteName.Text;
-                 string routeDescription = RouteDescription.Text;
-                 string routeTime = RouteTime.Text;
 
-                 var newRoute = new Route
-                 {
-                     Id = GetNewRouteId(),
-                     time = routeTime,
-                     Title = routeName,
-                     Type = "Пмаршрут",
-                     City = cityName,
-                     ImgRoutes = "user_route.jpg",
-                     ImgRoute = "user_route.jpg",
-                     Description = routeDescription,
-                     Coordinates = coords
-                 };
-
-                 AddRouteToFile(newRoute);
-                 RouteAdded?.Invoke(this, EventArgs.Empty);
-
-                 _routesPage.UpdateRoutes();
-
-                 await Navigation.PopAsync();
-             }*/
-            if (string.IsNullOrEmpty(coords) || string.IsNullOrEmpty(RouteName.Text))
+            if (string.IsNullOrEmpty(coords) || string.IsNullOrEmpty(RouteName.Text) || photo == null)
             {
-                await DisplayAlert("Ошибка", "Название маршрута и хотя бы одна точка на карте обязательны.", "OK");
+                await DisplayAlert("Ошибка", "Название маршрута, хотя бы одна точка на карте и изображение обязательны.", "OK");
                 return;
             }
 
             try
             {
-                // Создаем объект с НОВЫМИ свойствами
+                string imageUrl = string.Empty;
+                var stream = await photo.OpenReadAsync();
+                var memoryStream = new MemoryStream();
+                await stream.CopyToAsync(memoryStream);
+                var bytes = memoryStream.ToArray();
+
+                var fileName = $"{Guid.NewGuid()}{Path.GetExtension(photo.FileName)}";
+
+                await SupabaseService.Instance.Storage.From("route_images").Upload(bytes, fileName);
+
+                imageUrl = SupabaseService.Instance.Storage.From("route_images").GetPublicUrl(fileName);
+
+
+                string routeType = CheckBox.IsChecked ? "adminning" : "private";
                 var newRoute = new Route
                 {
-                    // ID теперь генерируется базой данных, его не нужно указывать
-                    UserId = SupabaseService.Instance.Auth.CurrentUser.Id, // Связываем маршрут с текущим пользователем
-                    Time = TimePicker.SelectedItem.ToString(), // Свойство Time с большой буквы
+                    UserId = SupabaseService.Instance.Auth.CurrentUser.Id,
+                    Time = TimePicker.SelectedItem.ToString(),
                     Title = RouteName.Text,
-                    Type = "Пмаршрут",
+                    Type = routeType,
                     City = cityName,
-                    ImageUrl = "user_route.jpg", // Пока оставляем как заглушку, позже заменим на загрузку файла
-                    ImagesGallery = new string[] { "user_route.jpg" }, // Тоже заглушка
+                    ImageUrl = imageUrl,
+                    ImagesGallery = new string[] { imageUrl },
                     Description = RouteDescription.Text,
                     Coordinates = coords
                 };
 
-                // Вставляем новый маршрут в базу данных Supabase
                 await SupabaseService.Instance.From<Route>().Insert(newRoute);
 
-                // Отправляем сообщение главной странице, чтобы она обновила список маршрутов
                 MessagingCenter.Send(this, "RefreshRoutes");
 
                 await Navigation.PopAsync();
@@ -204,35 +209,6 @@ namespace SaratovRoutes.Views
                 await button.ScaleTo(1, 50, Easing.CubicOut);
             }
         }
-        /*private int GetNewRouteId()
-        {
-            var routes = GetRoutesFromFile();
-            int maxUserRouteId = routes
-                .Where(r => r.Id >= 1000)
-                .DefaultIfEmpty(new Route { Id = 999 })
-                .Max(r => r.Id);
-            return maxUserRouteId + 1;
-        }*/
-
-        /*   private List<Route> GetRoutesFromFile()
-           {
-               if (!File.Exists(routesFilePath))
-               {
-                   return new List<Route>();
-               }
-
-               var json = File.ReadAllText(routesFilePath);
-               return JsonConvert.DeserializeObject<List<Route>>(json);
-           }*/
-
-        /*  private void AddRouteToFile(Route newRoute)
-          {
-              var routes = GetRoutesFromFile();
-              routes.Add(newRoute);
-
-              var json = JsonConvert.SerializeObject(routes, Formatting.Indented);
-              File.WriteAllText(routesFilePath, json);
-          }*/
 
         private void OnRemoveLastPointClicked(object sender, EventArgs e)
         {

@@ -45,10 +45,26 @@ namespace SaratovRoutes.Views
             {
                 FavoriteButton.IsVisible = true;
                 await CheckIfFavorite();
+
+                bool isOwner = !string.IsNullOrWhiteSpace(_route.UserId) && SupabaseService.Instance.Auth.CurrentUser.Id == _route.UserId;
+                bool isUserModifiable = _route.Type == "Privat" || _route.Type == "adminning";
+
+                if (isOwner && isUserModifiable)
+                {
+                    DeleteButton.IsVisible = true;
+                    ModerateButton.IsVisible = true;
+                }
+                else
+                {
+                    DeleteButton.IsVisible = false;
+                    ModerateButton.IsVisible = false;
+                }
             }
             else
             {
                 FavoriteButton.IsVisible = false;
+                DeleteButton.IsVisible = false;
+                ModerateButton.IsVisible = false;
             }
         }
 

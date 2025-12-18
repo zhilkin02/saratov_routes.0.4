@@ -72,8 +72,11 @@
                     FontSize="14"
                     TextColor="White"/>
 
+ 
+
             <!-- Кнопка "Удалить" -->
-            <Button Text="Удалить" 
+            <Button x:Name="DeleteButton" 
+                    Text="Удалить" 
                     Clicked="ButtonDelete_Clicked" 
                     HeightRequest="50" 
                     Pressed="OnButtonPressed" Released="OnButtonReleased"
@@ -81,19 +84,12 @@
                     HorizontalOptions="FillAndExpand" 
                     BackgroundColor="Black"
                     FontSize="14"
-                    TextColor="White">
-                <Button.Triggers>
-                    <DataTrigger TargetType="Button" Binding="{Binding Type}" Value="Пмаршрут">
-                        <Setter Property="IsVisible" Value="True"/>
-                    </DataTrigger>
-                    <DataTrigger TargetType="Button" Binding="{Binding Type}" Value="Маршрут">
-                        <Setter Property="IsVisible" Value="False"/>
-                    </DataTrigger>
-                </Button.Triggers>
-            </Button>
+                    TextColor="White"
+                    IsVisible="False"/>
 
             <!-- Кнопка "Отправить на модерацию" -->
-            <Button Text="Поделиться" 
+            <Button x:Name="ModerateButton" 
+                    Text="Поделиться" 
                     Clicked="ButtonModerate_Clicked" 
                     HeightRequest="50" 
                     Pressed="OnButtonPressed" Released="OnButtonReleased"
@@ -101,16 +97,9 @@
                     HorizontalOptions="FillAndExpand" 
                     BackgroundColor="Black"
                     FontSize="14"
-                    TextColor="White">
-                <Button.Triggers>
-                    <DataTrigger TargetType="Button" Binding="{Binding Type}" Value="Пмаршрут">
-                        <Setter Property="IsVisible" Value="True"/>
-                    </DataTrigger>
-                    <DataTrigger TargetType="Button" Binding="{Binding Type}" Value="Маршрут">
-                        <Setter Property="IsVisible" Value="False"/>
-                    </DataTrigger>
-                </Button.Triggers>
-            </Button>
+                    TextColor="White"
+                    IsVisible="False"/>
+
         </StackLayout>
     </Grid>
 </ContentPage>

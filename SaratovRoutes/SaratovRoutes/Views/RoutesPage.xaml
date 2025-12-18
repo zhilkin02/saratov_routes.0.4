@@ -20,63 +20,95 @@
                 </Frame>
                 <Button x:Name="AddButton" TextColor="White" IsVisible="False" BackgroundColor="Black" FontSize="13" Clicked="ButtonAdd_Clicked"   Pressed="OnButtonPressed" Released="OnButtonReleased" Text="Добавить"></Button>
             </StackLayout>
+
+
+            <!-- Фильтры (сворачиваемый блок) -->
             <Frame BackgroundColor="White"
-                   HasShadow="True"
-                   CornerRadius="10"
-                   Margin="5"
-                   Padding="0">
-                <StackLayout Orientation="Horizontal" HorizontalOptions="StartAndExpand" Margin="10,0,0,-3" Padding="0,0,0,0">
-                    <Label Text="Город:"
-                           FontAttributes="Bold"
-                           FontSize="Medium"
-                           TextColor="Black"
-                           Margin="30,12,0,0"/>
-                    <Frame BackgroundColor="White"
-                           HasShadow="True"
-                           BorderColor="Black"
-                           CornerRadius="10"
-                           Margin="0"
-                           Padding="0">
-                        <Picker x:Name="CityPicker" Title="Выберите город"  
-                                TextColor="Black" SelectedIndexChanged="OnCitySelected"
-                                BackgroundColor="White"/>
-                    </Frame>
-                    <Button Text="Очистить"
-                            Clicked="OnClearFilterClicked"
-                            Pressed="OnButtonPressed" Released="OnButtonReleased"
-                            BackgroundColor="White"
-                            TextColor="Black"/>
+HasShadow="True"
+CornerRadius="10"
+Margin="5"
+Padding="0">
+                <StackLayout>
+                    <!-- Заголовок фильтров -->
+                    <Grid Padding="10">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <Label Text="Фильтры"
+            FontAttributes="Bold"
+            FontSize="Medium"
+            TextColor="Black"
+            VerticalOptions="Center"/>
+                        <Button Grid.Column="1"
+             x:Name="ToggleFiltersButton"
+             Text="▲"
+             FontSize="15"
+              Margin="0,-10,0,0"
+             BackgroundColor="Transparent"
+             TextColor="Black"
+             Clicked="OnToggleFiltersClicked"/>
+                    </Grid>
+
+                    <!-- Содержимое фильтров (изначально видимо) -->
+                    <StackLayout x:Name="FiltersContent" IsVisible="True">
+                        <!-- Город -->
+                        <StackLayout Orientation="Horizontal" HorizontalOptions="StartAndExpand" Margin="10,0,10,10" Padding="0,0,0,0">
+                            <Label Text="Город:"
+                FontAttributes="Bold"
+                FontSize="Medium"
+                TextColor="Black"
+                VerticalOptions="Center"
+                WidthRequest="70"/>
+                            <Frame BackgroundColor="White"
+                HasShadow="True"
+                BorderColor="Black"
+                CornerRadius="10"
+                Margin="0"
+                Padding="0"
+                HorizontalOptions="FillAndExpand">
+                                <Picker x:Name="CityPicker" Title="Выберите город"  
+                     TextColor="Black" SelectedIndexChanged="OnCitySelected"
+                     BackgroundColor="White"/>
+                            </Frame>
+                            <Button Text="Очистить"
+                 Clicked="OnClearFilterClicked"
+                 Pressed="OnButtonPressed" Released="OnButtonReleased"
+                 BackgroundColor="White"
+                 TextColor="Black"
+                 Margin="5,0,0,0"/>
+                        </StackLayout>
+
+                        <!-- Время -->
+                        <StackLayout Orientation="Horizontal" HorizontalOptions="StartAndExpand" Margin="10,0,10,5" Padding="0,0,0,0">
+                            <Label Text="Время:"
+                FontAttributes="Bold"
+                FontSize="Medium"
+                TextColor="Black"
+                VerticalOptions="Center"
+                WidthRequest="70"/>
+                            <Frame BackgroundColor="White"
+                HasShadow="True"
+                BorderColor="Black"
+                CornerRadius="10"
+                Margin="0"
+                Padding="0"
+                HorizontalOptions="FillAndExpand">
+                                <Picker x:Name="DurationPicker" Title="Выберите время"  
+                     TextColor="Black" SelectedIndexChanged="OnDurationSelected"
+                     BackgroundColor="White"/>
+                            </Frame>
+                            <Button Text="Очистить"
+                 Clicked="OnClearDurationFilterClicked"
+                 Pressed="OnButtonPressed" Released="OnButtonReleased"
+                 BackgroundColor="White"
+                 TextColor="Black"
+                 Margin="5,0,0,0"/>
+                        </StackLayout>
+                    </StackLayout>
                 </StackLayout>
             </Frame>
-            <!--  фильтр время-->
-            <Frame BackgroundColor="White"
-                   HasShadow="True"
-                   CornerRadius="10"
-                   Margin="5"
-                   Padding="0">
-                <StackLayout Orientation="Horizontal" HorizontalOptions="StartAndExpand" Margin="10,0,0,-3" Padding="0,0,0,0">
-                    <Label Text="Время:"
-                           FontAttributes="Bold"
-                           FontSize="Medium"
-                           TextColor="Black"
-                           Margin="20,12,0,0"/>
-                    <Frame BackgroundColor="White"
-                           HasShadow="True"
-                           BorderColor="Black"
-                           CornerRadius="10"
-                           Margin="0"
-                           Padding="0">
-                        <Picker x:Name="DurationPicker" Title="Выберите время"  
-                                TextColor="Black" SelectedIndexChanged="OnDurationSelected"
-                                BackgroundColor="White"/>
-                    </Frame>
-                    <Button Text="Очистить"
-                            Clicked="OnClearDurationFilterClicked"
-                            Pressed="OnButtonPressed" Released="OnButtonReleased"
-                            BackgroundColor="White"
-                            TextColor="Black"/>
-                </StackLayout>
-            </Frame>
+
 
             <!-- CollectionView для отображения маршрутов -->
             <CollectionView x:Name="RouteView"
