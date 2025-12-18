@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaratovRoutes.Views.LoginPage"
+             BackgroundColor="White"
+             NavigationPage.HasNavigationBar="False" 
+             >
+
+    <Grid RowDefinitions="Auto,*" Padding="20,0,20,0">
+        <Button   Margin="10,40,10,10" Grid.Row="0"  FontSize="30"   Text="&lt;   Вернуться" Clicked="OnDelButtonClicked" 
+                   Style="{StaticResource Light}"   BorderColor="#333" BackgroundColor="Transparent" BorderWidth="1" CornerRadius="20"
+                />
+
+
+
+        <StackLayout Grid.Row="1"  VerticalOptions="End"  Spacing="20"
+                     
+                     
+                     >
+            <Frame  CornerRadius="20" Padding="0" BackgroundColor="#ededed" Margin="10,0,10,10">
+                <Entry x:Name="EmailEntry" Placeholder="Email" Keyboard="Email"  
+              FontSize="Title" 
+          HeightRequest="60"   
+               />
+            </Frame>
+            <Frame  CornerRadius="20" Padding="0" BackgroundColor="#ededed" Margin="10,0,10,100">
+                <Entry x:Name="PasswordEntry" Placeholder="Пароль" IsPassword="True" TextColor="Black" 
+                    FontSize="Title" HeightRequest="60"/>
+            </Frame>
+            <!--<Button Text="Войти" Clicked="OnLoginButtonClicked" BackgroundColor="Black" TextColor="White"/>-->
+        <!--<Button Text="Нет аккаунта? Зарегистрироваться" Clicked="OnRegisterButtonClicked" BackgroundColor="Transparent" TextColor="Gray"/>
+
+        <Button Text="Пропустить" Clicked="OnSkipButtonClicked" BackgroundColor="Transparent" TextColor="Gray"/>-->
+            <Button Style="{StaticResource Dark}" Text="Войти" Clicked="OnLoginButtonClicked" Margin="10,0,10,80"/>
+
+
+        </StackLayout>
+    </Grid>
+</ContentPage>

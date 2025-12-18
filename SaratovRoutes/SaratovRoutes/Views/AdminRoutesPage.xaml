@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaratovRoutes.Views.AdminRoutesPage"
+             Title="Модерация маршрутов">
+    <StackLayout>
+        <ListView x:Name="RoutesListView"
+                  ItemSelected="OnRouteSelected"
+                  HasUnevenRows="True"
+                  SeparatorVisibility="None"
+                  IsPullToRefreshEnabled="True"
+                  Refreshing="OnRefreshing">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame Margin="10" CornerRadius="10" HasShadow="True">
+                            <StackLayout>
+                                <Image Source="{Binding ImageUrl}" 
+                                       Aspect="AspectFill" 
+                                       HeightRequest="150"/>
+                                <Label Text="{Binding Title}" 
+                                       FontAttributes="Bold" 
+                                       FontSize="18" 
+                                       Margin="10,5,10,0"/>
+                                <Label Text="{Binding City}" 
+                                       FontSize="14" 
+                                       TextColor="Gray" 
+                                       Margin="10,0,10,5"/>
+                            </StackLayout>
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </StackLayout>
+</ContentPage>

@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaratovRoutes.Views.FavoritesPage"
+             Title="Избранное">
+    <StackLayout>
+        <!--<Label Text="Избранные маршруты" 
+               FontSize="Large" 
+               HorizontalOptions="Center" 
+               Margin="10"/>-->
+
+        <CollectionView x:Name="FavoritesCollectionView"
+                        SelectionMode="Single"
+                        SelectionChanged="OnFavoriteSelected">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="10">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+
+                        <Frame HasShadow="True" BorderColor="LightGray" CornerRadius="10" Margin="5">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="*"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+
+                                <Image Grid.Row="0" Source="{Binding ImageUrl}" Aspect="AspectFill"/>
+
+                                <StackLayout Grid.Row="0" VerticalOptions="End" BackgroundColor="#80000000" Padding="10">
+                                    <Label Text="{Binding Time}" TextColor="White" FontAttributes="Bold"/>
+                                    <Label Text="{Binding City}" TextColor="White" FontAttributes="Bold"/>
+                                </StackLayout>
+
+                                <Label Grid.Row="1" Text="{Binding Title}" FontAttributes="Bold" TextColor="Black" FontSize="Medium" Margin="5"/>
+                            </Grid>
+                        </Frame>
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+            <CollectionView.EmptyView>
+                <StackLayout Padding="20">
+                    <Label Text="У вас пока нет избранных маршрутов." HorizontalOptions="Center" FontSize="Medium"/>
+                </StackLayout>
+            </CollectionView.EmptyView>
+        </CollectionView>
+    </StackLayout>
+</ContentPage>

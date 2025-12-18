@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaratovRoutes.Views.StoryPage"
+             Title="История">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem Text="🗑️" Clicked="OnDeleteClicked" Order="Primary" />
+    </ContentPage.ToolbarItems>
+
+    <ContentPage.Content>
+        <ScrollView>
+            <StackLayout Padding="20" Spacing="15">
+
+                <!-- Изображение истории -->
+                <Frame x:Name="ImageFrame"
+                       HeightRequest="250"
+                       CornerRadius="10"
+                       BackgroundColor="LightGray"
+                       Padding="0"
+                       IsVisible="False"
+                       HorizontalOptions="FillAndExpand">
+                    <Image x:Name="StoryImage"
+                           Aspect="AspectFill"
+                           HorizontalOptions="FillAndExpand"/>
+                </Frame>
+
+                <!-- Заголовок -->
+                <Label x:Name="TitleLabel"
+                       FontSize="24" 
+                       FontAttributes="Bold"
+                       TextColor="Black"
+                       LineBreakMode="WordWrap"/>
+
+                <!-- Дата создания -->
+                <Label x:Name="DateLabel"
+                       FontSize="14"
+                       TextColor="Gray"/>
+
+                <!-- Местоположение -->
+                <StackLayout x:Name="LocationContainer"
+                             Orientation="Horizontal"
+                             Spacing="5"
+                             IsVisible="False">
+                    <Label Text="📍"
+                           FontSize="14"
+                           VerticalOptions="Center"/>
+                    <Label x:Name="LocationLabel"
+                           FontSize="14"
+                           TextColor="#2196F3"
+                           VerticalOptions="Center">
+        
+                    </Label>
+                </StackLayout>
+
+                <!-- Разделитель -->
+                <BoxView HeightRequest="1"
+                         BackgroundColor="LightGray"
+                         Margin="0,10,0,10"/>
+
+                <!-- Описание -->
+                <StackLayout>
+                    <Label Text="Описание:"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="Black"
+                           Margin="0,0,0,5"/>
+                    <Label x:Name="ContentLabel"
+                           FontSize="14"
+                           TextColor="Black"
+                           LineBreakMode="WordWrap"/>
+                </StackLayout>
+
+                <!-- Карта (если есть координаты) -->
+                <StackLayout x:Name="MapContainer"
+                             Spacing="10"
+                             >
+                    <Label Text="Местоположение на карте:"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="Black"/>
+                    <Frame HeightRequest="300"
+                           CornerRadius="10"
+                           Padding="0"
+                           HasShadow="True">
+                        <WebView x:Name="StoryMap"
+                                 HeightRequest="300"
+                                 VerticalOptions="FillAndExpand"
+                                 HorizontalOptions="FillAndExpand"/>
+                    </Frame>
+                </StackLayout>
+
+                <!-- Время создания в нижнем углу -->
+                <Label x:Name="FooterDateLabel"
+                       FontSize="12"
+                       TextColor="DarkGray"
+                       HorizontalOptions="End"
+                       Margin="0,20,0,0"/>
+
+            </StackLayout>
+        </ScrollView>
+    </ContentPage.Content>
+</ContentPage>

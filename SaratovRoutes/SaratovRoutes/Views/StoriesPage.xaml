@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaratovRoutes.Views.StoriesPage"
+             Title="Истории">
+
+    <ContentPage.Content>
+        <StackLayout>
+
+            <!-- Кнопка создания новой истории -->
+            <Button Text="➕ Создать историю"
+                    Clicked="OnCreateStoryClicked"
+                    Margin="10"
+                    BackgroundColor="#4CAF50"
+                    TextColor="White"
+                    FontSize="16"
+                    HeightRequest="50"
+                    CornerRadius="10"
+                    VerticalOptions="Start"/>
+
+            <!-- Список историй -->
+            <CollectionView x:Name="StoriesView"
+                            Margin="4"
+                            SelectionMode="Single"
+                            SelectionChanged="OnStorySelected">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame HasShadow="True" 
+                               BorderColor="LightGray" 
+                               CornerRadius="10" 
+                               Margin="10,5,10,5"
+                               Padding="15">
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto" />
+                                </Grid.RowDefinitions>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+
+                                <!-- Название истории -->
+                                <Label Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"
+                                       Text="{Binding Title}" 
+                                       FontSize="16" 
+                                       FontAttributes="Bold"
+                                       TextColor="Black"
+                                       VerticalOptions="Center"
+                                       LineBreakMode="TailTruncation"/>
+
+                                <!-- Дата создания -->
+                                <Label Grid.Row="1" Grid.Column="0"
+                                       Text="{Binding CreatedDate, StringFormat='Создано: {0:dd.MM.yyyy HH:mm}'}" 
+                                       FontSize="12"
+                                       TextColor="Gray"
+                                       VerticalOptions="Center"/>
+
+                               
+                            </Grid>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+
+                <!-- Заглушка при пустом списке -->
+                <CollectionView.EmptyView>
+                    <StackLayout VerticalOptions="Center" 
+                                 HorizontalOptions="Center"
+                                 Padding="20">
+                        <Label Text="📝"
+                               FontSize="50"
+                               HorizontalOptions="Center"/>
+                        <Label Text="У вас пока нет историй"
+                               FontSize="16"
+                               TextColor="Gray"
+                               HorizontalOptions="Center"
+                               Margin="0,10,0,0"/>
+                        <Label Text="Нажмите 'Создать историю' чтобы добавить первую"
+                               FontSize="14"
+                               TextColor="LightGray"
+                               HorizontalOptions="Center"/>
+                    </StackLayout>
+                </CollectionView.EmptyView>
+            </CollectionView>
+
+            <!-- Низ страницы с кнопками -->
+            <Frame BackgroundColor="White"
+                   HasShadow="True"
+                   CornerRadius="10"
+                   Margin="2"
+                   Padding="0"
+                   BorderColor="Black">
+                <StackLayout BackgroundColor="White" 
+                             VerticalOptions="EndAndExpand" 
+                             HorizontalOptions="CenterAndExpand" 
+                             Orientation="Horizontal"
+                             Padding="10,5,10,5" 
+                             Margin="0,0,0,0">
+
+                    <!-- Кнопка Истории (активная) -->
+                    <Frame BackgroundColor="LightGray"
+                           HasShadow="True" 
+                           CornerRadius="10"
+                           Margin="1" 
+                           Padding="0">
+                        <ImageButton Margin="20,0,20,0" 
+                                     BackgroundColor="LightGray" 
+                                     Source="routes_icon.png" 
+                                     WidthRequest="50" 
+                                     HeightRequest="50"
+                                     Pressed="OnButtonPressed" 
+                                     Released="OnButtonReleased"/>
+                    </Frame>
+
+                    <!-- Кнопка Карты -->
+                    <Frame BackgroundColor="White"
+                           HasShadow="True" 
+                           CornerRadius="10"
+                           Margin="1" 
+                           Padding="0">
+                        <ImageButton Margin="20,0,20,0" 
+                                     BackgroundColor="White" 
+                                     Source="map_icon.png" 
+                                     Clicked="ButtonMap_Clicked" 
+                                     WidthRequest="50" 
+                                     HeightRequest="50"
+                                     Pressed="OnButtonPressed" 
+                                     Released="OnButtonReleased"/>
+                    </Frame>
+
+                    <!-- Кнопка Погоды -->
+                    <Frame BackgroundColor="White"
+                           HasShadow="True" 
+                           CornerRadius="10"
+                           Margin="1" 
+                           Padding="0">
+                        <ImageButton Margin="20,0,20,0" 
+                                     BackgroundColor="White" 
+                                     Source="weather_icon.png" 
+                                     Clicked="ButtonWeather_Clicked" 
+                                     WidthRequest="50" 
+                                     HeightRequest="50"
+                                     Pressed="OnButtonPressed" 
+                                     Released="OnButtonReleased"/>
+                    </Frame>
+                </StackLayout>
+            </Frame>
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

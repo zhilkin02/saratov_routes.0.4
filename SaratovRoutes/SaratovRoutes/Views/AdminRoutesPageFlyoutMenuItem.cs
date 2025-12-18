@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace SaratovRoutes.Views
+{
+    public class AdminRoutesPageFlyoutMenuItem
+    {
+        public AdminRoutesPageFlyoutMenuItem()
+        {
+            TargetType = typeof(AdminRoutesPageFlyoutMenuItem);
+        }
+        public int Id { get; set; }
+        public string Title { get; set; }
+
+        public Type TargetType { get; set; }
+    }
+}

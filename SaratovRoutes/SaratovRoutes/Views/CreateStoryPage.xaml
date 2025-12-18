@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaratovRoutes.Views.CreateStoryPage"
+             Title="Создать историю"
+             BackgroundColor="#FFFFFF">
+
+    <ContentPage.Content>
+        <Grid RowDefinitions="*,Auto">
+            <!-- ScrollView для контента -->
+            <ScrollView Grid.Row="0" VerticalScrollBarVisibility="Always">
+                <StackLayout Padding="20" Spacing="15">
+
+                    <!-- Заголовок -->
+                    <Label Text="Новая история" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="Black"
+                           HorizontalOptions="Center"/>
+
+                    <!-- Поле для названия истории -->
+                    <StackLayout>
+                        <Label Text="Название истории:" 
+                               FontSize="14"
+                               TextColor="Black"/>
+                        <Entry x:Name="TitleEntry"
+                               BackgroundColor="GhostWhite" 
+                               PlaceholderColor="#80000000" 
+                               TextColor="Black" 
+                               Placeholder="Введите название истории"
+                               HeightRequest="40"/>
+                    </StackLayout>
+
+                    <!-- Поле для описания -->
+                    <StackLayout>
+                        <Label Text="Описание истории:" 
+                               FontSize="14"
+                               TextColor="Black"/>
+                        <Editor x:Name="ContentEditor"
+                                BackgroundColor="GhostWhite" 
+                                PlaceholderColor="#80000000"  
+                                TextColor="Black"  
+                                Placeholder="Расскажите вашу историю..."
+                                HeightRequest="150"
+                                AutoSize="TextChanges"/>
+                    </StackLayout>
+
+                    <!-- Изображение истории -->
+                    <StackLayout>
+                        <Label Text="Изображение для истории (необязательно):" 
+                               FontSize="14"
+                               TextColor="Black"/>
+
+                        <!-- Превью выбранного изображения -->
+                        <Frame x:Name="ImagePreviewFrame"
+                               HeightRequest="200"
+                               CornerRadius="10"
+                               BackgroundColor="LightGray"
+                               Padding="0"
+                               IsVisible="False">
+                            <Image x:Name="PreviewImage"
+                                   Aspect="AspectFill"/>
+                        </Frame>
+
+                        <!-- Кнопки для выбора изображения -->
+                        <Grid ColumnSpacing="10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <Button Grid.Column="0"
+                                    Text="📁 Из галереи"
+                                    BackgroundColor="#2196F3"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    HeightRequest="45"
+                                    Clicked="OnPickImageClicked"
+                                    Pressed="OnButtonPressed" 
+                                    Released="OnButtonReleased"/>
+
+                            <Button Grid.Column="1"
+                                    Text="📷 Сделать фото"
+                                    BackgroundColor="#4CAF50"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    HeightRequest="45"
+                                    Clicked="OnTakePhotoClicked"
+                                    Pressed="OnButtonPressed" 
+                                    Released="OnButtonReleased"/>
+                        </Grid>
+
+                        <!-- Кнопка удаления изображения -->
+                        <Button x:Name="RemoveImageButton"
+                                Text="🗑️ Удалить изображение"
+                                BackgroundColor="#F44336"
+                                TextColor="White"
+                                CornerRadius="10"
+                                HeightRequest="40"
+                                Margin="0,5,0,0"
+                                IsVisible="False"
+                                Clicked="OnRemoveImageClicked"
+                                Pressed="OnButtonPressed" 
+                                Released="OnButtonReleased"/>
+                    </StackLayout>
+
+                    <!-- Карта для выбора места -->
+                    <StackLayout>
+                        <Label Text="Место истории (необязательно):" 
+                               FontSize="14"
+                               TextColor="Black"/>
+
+                        <WebView x:Name="MapView" 
+                                 HeightRequest="350" 
+                                 VerticalOptions="FillAndExpand" 
+                                 HorizontalOptions="FillAndExpand" />
+
+                        <Button x:Name="RemovePointButton"
+                                Text="🗑️ Удалить точку"
+                                BackgroundColor="#FF9800"
+                                TextColor="White"
+                                CornerRadius="10"
+                                HeightRequest="40"
+                                Margin="0,5,0,0"
+                                IsVisible="False"
+                                Clicked="OnRemovePointClicked"
+                                Pressed="OnButtonPressed" 
+                                Released="OnButtonReleased"/>
+                    </StackLayout>
+
+                </StackLayout>
+            </ScrollView>
+
+            <!-- Кнопка сохранения -->
+            <StackLayout Grid.Row="1" 
+                         BackgroundColor="White" 
+                         VerticalOptions="End" 
+                         Padding="20,10,20,10">
+                <Button x:Name="SaveButton"
+                        HeightRequest="55" 
+                        VerticalOptions="End" 
+                        HorizontalOptions="FillAndExpand" 
+                        BackgroundColor="Black" 
+                        FontSize="16"
+                        TextColor="White" 
+                        Text="Сохранить историю" 
+                        Pressed="OnButtonPressed" 
+                        Released="OnButtonReleased" 
+                        Clicked="OnSaveStoryClicked"/>
+            </StackLayout>
+        </Grid>
+    </ContentPage.Content>
+</ContentPage>

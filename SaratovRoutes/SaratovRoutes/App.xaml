@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Application xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaratovRoutes.App"
+            >
+    <Application.Resources >
+        <ResourceDictionary >
+   
+            <Style TargetType="NavigationPage">
+                <Setter Property="BarBackgroundColor" Value="White"  />
+
+                <Setter Property="BarTextColor" Value="Black"  />
+              
+            </Style>
+            <Style TargetType="Entry">
+                <Setter Property="BackgroundColor" Value="#ededed"  />
+
+                <Setter Property="TextColor" Value="DarkGray"  />
+                <Setter Property="PlaceholderColor" Value="DarkGray"  />
+                <Setter Property="FontSize" Value="Title"/>
+                <Setter Property="HeightRequest" Value="60"/>
+
+            </Style>
+
+
+            <Style TargetType="Button" >
+                <Setter Property="HorizontalOptions" Value="FillAndExpand"  />
+                <Setter Property="TextTransform" Value="None"  />
+                <Setter Property="FontSize" Value="Title"  />
+                <Setter Property="HeightRequest" Value="60"  />
+                <Setter Property="CornerRadius" Value="20"  />
+
+            </Style>
+
+                <Style TargetType="Button"  x:Key="Dark" >
+
+                <Setter Property="TextColor" Value="#F2F2F2"  />
+                <Setter Property="BackgroundColor" Value="#333"  />
+
+            </Style>
+
+
+            <Style TargetType="Button" x:Key= "Light">
+                
+                <Setter Property="TextColor" Value="#333"  />
+                <Setter Property="BackgroundColor" Value="#ededed"  />
+                
+            </Style>
+
+
+            <Style TargetType="Button" x:Key="Not">
+
+                <Setter Property="TextColor" Value="#333"  />
+                <Setter Property="BackgroundColor" Value="Transparent"  />
+
+            </Style>
+
+        </ResourceDictionary>
+        
+    </Application.Resources>
+</Application>
